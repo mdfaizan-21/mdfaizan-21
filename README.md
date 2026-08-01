@@ -45,6 +45,7 @@ Full Stack Java Developer
 - 👯 **Open to collaborate on:** Open Source Projects
 - 💬 **Ask me about:** Java, DSA, & System Design
 - 📫 **Reach me at:** `2k23.cs2314006@gmail.com`
+- **Check out my portfolio**   <a href="https://faizan-portfolios.netlify.app/" target="_blank">Portfolio</a>
 
 ---
 ## 📊 GitHub Stats
