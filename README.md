@@ -57,6 +57,19 @@ Full Stack Java Developer
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mdfaizan-21&theme=radical" />
 </p>
+---
+<h1> Achievements </h1>
+
+<div align="center">
+
+<a href="https://github.com/ryo-ma/github-profile-trophy">
+<img src="https://github-trophies.vercel.app/?username=mdfaizan-21&theme=darkhub&no-frame=true&no-bg=true&column=7" />
+</a>
+
+</div>
+
+<br/>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🧠 Tech Stack
 
