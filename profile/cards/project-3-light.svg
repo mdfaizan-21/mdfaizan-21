@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="224" viewBox="0 0 630 224" role="img" aria-label="Vibe Code Editor — Collaborative web-based code editor built with Next.js, TypeScript &amp; JavaScript.">
+  <title>Vibe Code Editor — Collaborative web-based code editor built with Next.js, TypeScript &amp; JavaScript.</title>
+  <defs>
+    
+  </defs>
+  <style>
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:block;src:url(data:font/woff2;base64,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) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:block;src:url(data:font/woff2;base64,d09GMgABAAAAAAS0ABAAAAAACWwAAARYAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAfBEICoZohUoLIAABNgIkAzwEIAWEJgcgDAcblgdRlFDODmQ/C3Iy13RE44gH8bY4k0VZ/nVWKN7+RqMTOi/x8P9z5X0/s5QsURkVSiRQ20qg48kIoDGyRLLseX7I039p6gx2UmqAsy5tUyyDcP6AbuRt1O0f/1H9D+APO/8Ly/7/e6fv1qZEutgUyjga8zaXRt8ay9oWUFFkY9lY9K0C2zrAOhFCR94+UlQdPbIsLkqgHpBkQiZUqxHq1AuBXF9hkJm5C1fiK0EFCOQm0GONLI86SJ48zAOxsnLBQMKvpR4wKQ4yOw7iIwiUgKf2UEj7hRqltJZVVkW6lNYCWJDOj82QE1qARB3PMPzV86cDdw3Un/39f0D2N9IGQu58PCYNT2cYiCOEWgntWBiKdca692Rg38ltB6NJaMeWCSmaAQIJojqVSWsB0k+QkKEdKtCObS/QyQuq2kAGJrU6UGiMXv0V9Ck6/YrKD5998sJdd9x0zRWXC3hWiApNEHv750uimpgDoBton2n15UmkAuRJrSpi4C/c3Ls8yJlDhMJWjwBfN/LS0QsEvXD8Els7fA75hb18dUfq2S3W9gPrOXiGcRrUk6OLzUXDrcNe144HNGHNi8ZGshDyqsJKLGkGGmQyrYZ4kQ0YWjXBi/S/cTRWG1gpj3wMtu4vQdLqHZxc74MxfxMNrsFgLBtoSIWZ1sOa8aKCUyim8pi8L5gaAE8RaB5FFAp56sEwB1Y/IzNfsLVPMF3OFOTuJaTterVB2mYjcvMshKzNMElQOD6Aa/BBHLfgkzoZaSFg7dlrl+JzkDPoSOGCt29OL7rOZz3Lpkjdy044zybrW1gvMC4pNnwMo0fPJq6is+Ef/zmdVWXuIS+0R2tPOrLqiFWiLiuzHl/F6+GvoHJnT/sFstdTRfXD0dmrE2ejdJgrcCLlz4jmZ80fBmMFuXtE0nbdqi4yZelck6VyRHNVonxUkqJ0jLnnnq/2NUbImsXiCZn/LwQW9n41POqJfPm0F8bwc3c/Lbisp2TBRFG5boVRQWdOa41lEZWTPSBaJgZhc8IgHVnW4J+2tIFykUlzkSI6K7tAVA97y+rrSrwu9Fy4Nnlt/9i+F4Ff7IExMwmvo6NfJ8QvA2s41KJaY2u5MKZiIUjjUR+bTyBNYsO8WlGbp/I/H80+w9u9h1fR/mc7f34pRaam7LdQLYHgrQfT2hHZvXsIHteU1lqvYS6shSGwSDxbstBeh80w5pvgDQSa3MR3D0j1todlEgqXZKJUh7JPJYa+fmJSq4yZSRaxZLh2rNJbrrLaUDEqQb1OrFarjE3q5ZfZTIjlGC6kLgX6kZxoZnUoNCubfoUo/fR6kWhd+pRgdGGk02M4dapF6dWH7uWi5MgI+2XLBgaipCSqfi4pJOnjjg+02+1vX2vA6Dai9ymWi0EWlyVKdQuoDi7Ip1wvhh3FrF8UnQH9bBi91JO0ZapfNxkjlymTFW30cwM6ZDBjuGTa3WY+MZMM5RlXSQ4Q8h9F5ZWuAgAAAA==) format('woff2');}
+
+    svg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .bold { font-weight: 700; }
+    .reg { font-weight: 400; }
+    @keyframes pr0{0%,1.5%{opacity:1;transform:scale(1)}4.5%,6%{opacity:0;transform:scale(0.15)}8.5%{opacity:1;transform:scale(1.08)}9.9%,100%{opacity:1;transform:scale(1)}}
+.pr0{transform-box:fill-box;transform-origin:center;animation:pr0 12s ease-in-out infinite;}
+@keyframes pr1{0%,1.5%{opacity:1;transform:scale(1)}4.5%,9.4%{opacity:0;transform:scale(0.15)}11.9%{opacity:1;transform:scale(1.08)}13.3%,100%{opacity:1;transform:scale(1)}}
+.pr1{transform-box:fill-box;transform-origin:center;animation:pr1 12s ease-in-out infinite;}
+@keyframes pr2{0%,1.5%{opacity:1;transform:scale(1)}4.5%,12.7%{opacity:0;transform:scale(0.15)}15.3%{opacity:1;transform:scale(1.08)}16.6%,100%{opacity:1;transform:scale(1)}}
+.pr2{transform-box:fill-box;transform-origin:center;animation:pr2 12s ease-in-out infinite;}
+@keyframes pr3{0%,1.5%{opacity:1;transform:scale(1)}4.5%,16.1%{opacity:0;transform:scale(0.15)}18.6%{opacity:1;transform:scale(1.08)}20%,100%{opacity:1;transform:scale(1)}}
+.pr3{transform-box:fill-box;transform-origin:center;animation:pr3 12s ease-in-out infinite;}
+@keyframes pf0{0%,1.5%{opacity:1;transform:none}4.5%,8%{opacity:0;transform:translateY(8px)}12.2%,100%{opacity:1;transform:none}}
+.pf0{animation:pf0 12s cubic-bezier(.22,.9,.32,1) infinite;}
+@keyframes pf1{0%,1.5%{opacity:1;transform:none}4.5%,11.9%{opacity:0;transform:translateY(8px)}16.1%,100%{opacity:1;transform:none}}
+.pf1{animation:pf1 12s cubic-bezier(.22,.9,.32,1) infinite;}
+@keyframes pf2{0%,1.5%{opacity:1;transform:none}4.5%,15.9%{opacity:0;transform:translateY(8px)}20.1%,100%{opacity:1;transform:none}}
+.pf2{animation:pf2 12s cubic-bezier(.22,.9,.32,1) infinite;}
+@keyframes pf3{0%,1.5%{opacity:1;transform:none}4.5%,19.8%{opacity:0;transform:translateY(8px)}24%,100%{opacity:1;transform:none}}
+.pf3{animation:pf3 12s cubic-bezier(.22,.9,.32,1) infinite;}
+
+    
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+  </style>
+  <rect x="0.5" y="0.5" width="629" height="223" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
+  
+    <!-- Top accent bar -->
+    <rect x="30" y="28" width="24" height="24" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1" class="pr3"/>
+    <svg x="34.5" y="32.5" width="15" height="15" viewBox="0 0 24 24" color="#9A0B10"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M5 16h14"/><path d="M9 3.5v12.5"/></g></svg>
+    <g class="pf0">
+      <text x="66" y="45" font-size="17" fill="#1E0B0C" class="bold">Vibe Code Editor</text>
+      <text x="30" y="76" font-size="12" fill="#7A5E5A" class="reg">Web-Based-Collaborative-Code-Editor</text>
+    </g>
+    <rect x="576" y="26" width="9" height="9" rx="2" fill="#F08A80" class="pr0"/><rect x="588" y="26" width="9" height="9" rx="2" fill="#E1141A" class="pr1"/><rect x="588" y="38" width="9" height="9" rx="2" fill="#9A0B10" class="pr2"/>
+
+    <line x1="30" y1="88" x2="600" y2="88" stroke="#EAD3CC" stroke-width="1"/>
+    <g class="pf1"><text x="30" y="116" font-size="13.5" fill="#7A5E5A" class="reg">Collaborative web-based code editor built with Next.js, TypeScript &amp;</text><text x="30" y="140" font-size="13.5" fill="#7A5E5A" class="reg">JavaScript.</text></g>
+
+    <line x1="30" y1="162" x2="600" y2="162" stroke="#EAD3CC" stroke-width="1" stroke-dasharray="3 4"/>
+
+    <!-- Bottom language dot + tags -->
+    <g class="pf2">
+      <rect x="30" y="184" width="11" height="11" rx="2.5" fill="#9A0B10"/>
+      <text x="49" y="194" font-size="12.5" fill="#1E0B0C" class="reg">TypeScript</text>
+    </g>
+    <g class="pf3">
+      
+      <rect x="412" y="178" width="90" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+      <text x="457" y="194" font-size="11.5" fill="#1E0B0C" text-anchor="middle" class="reg">JavaScript</text>
+    
+      <rect x="510" y="178" width="90" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+      <text x="555" y="194" font-size="11.5" fill="#1E0B0C" text-anchor="middle" class="reg">TypeScript</text>
+    
+    </g>
+  
+</svg>

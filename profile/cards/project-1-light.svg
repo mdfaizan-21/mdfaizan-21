@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="224" viewBox="0 0 630 224" role="img" aria-label="NYC Taxi Trip Pipeline — Batch &amp; real-time streaming pipeline with PySpark, Databricks, Delta Lake &amp; Kafka.">
+  <title>NYC Taxi Trip Pipeline — Batch &amp; real-time streaming pipeline with PySpark, Databricks, Delta Lake &amp; Kafka.</title>
+  <defs>
+    
+  </defs>
+  <style>
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:block;src:url(data:font/woff2;base64,d09GMgABAAAAAA18ABAAAAAAHegAAA0dAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGkYbHhyLUAZgP1NUQVReAIEaEQgKohCadgtwAAE2AiQDgVwEIAWEPgcgDAcbxBijoo6SVukh+6sD21Rb0N/QEqG0VZA2XIjP/lyRTyAPNEfJCDPUo6CIcTC6xUTY+qwHT/hN881I3rOlpRBvjhDrOAVmp2WngPyF+EnIzvB06r90c6FMCsukiHAI1OX14gtUXWrN7Eh82P08fBzq+z+bIrZt8gQMbw0u0FyAOwDb81JN6tWsnP0MyX/YwrdtNjzrltCz0BwrLMn8a67X7ttcZpIyOGLhAOV919bIqv3Jdi57e9skd1c4/IC5MqaAJFSFTAqADkESCInG8/1e57tjOVZLLEkN4pUQJOMhzs++dQgIAYAqEHnC8UQkIhIJUaOGqFNHNGgkmrURHToIAU67djJfvnYrhrKAgQEAApyZDhHnOTVjHz7sAJI0k8XmNRkuCGsoBuTQutt5v8Og72t33Y8khPH+NcAYxAnFVqpe4zzOt0u3oUYabawJJey//dQ22bJjvjpxlm23sfnFfGrum4umYo5jieVGgl7tJtbf9HNdpadBoTZqHojylh/kQ5knx0gV/zqxKjjzc57lDlc5yWFCaChS7YBuJRLXLny2EYFlGFSLt/E3tlvDuJC8jxJCWb6n2zHBFxE5Wuy1biWfVnOUpj5DD52zAwuJoVIGEi+gmr8QxkeMhGrjHsZiMDxpo0LV9Fd3ixgWl7iAQU2GiYopIyjBpRl56z0kWby3MNODtViBjJaMWKqTMASVQqW6yWKwP5FRFNlYZgqcMnc7Ms9BDFULc+VdamY2KjcWRcnZBInUEXfa+Rfi4Trgjkb5mX5aPWsD7UpUCWiSYiy+Q6QEXbgR8UoZYvG41gC3KnlC9bgr0KLEFQSIHJzcrKBrs80hDC+AktOrx25LN4UErybe0Yw1VvLcbhvqZtTkVMapxvGJfBxJ9UFAHcPEc7IM8U98zVrNvUcidZIouEY8p1OQpgxXcqnmQdcnNICrxErsVN05NSP9O0zaSI2ZMvNFlMDSPmiZ1fkNxFyprfqVEWO1AwUGpK8Ikxshv7XoTrIz3zDok4PX6r7GazhQXQFPSk/iXGOnOU2+S7ZwGb+MUeCnaRrowuD9jK6/g8HBK0lgtbQaq6pWnsnla9Wnf3jenWz2yjJy0GtTCmCNPLosKYiFAEXBoV9x3NVTAE+SObrwb/Uljs9UcjLk88MEbeg7QCZHiDwF9QwYSs977nWYANj7sPN+kowYrrGUBRrpKMQG2rRyHuhPTXR2ZAmQXyCESczFcFtM3v7AEqGMXfp4i2lYFLOJotRp0v4CjzS2thnsOqxUpQatlzKIYuAJl511ykl77NZiZwlw84LgyXbp1knIiwTADAAHAGwCcj0I/oDVABMBgKGEUKNLiloCClRS2gWhIGQ0mAMoK6B0zOTY5o5SVyuELgqiQnM8psM3xZ2trr4rbnJRMrKxNm6OG8fVdTXHoW2I7cEa6QUfqgkcP5+3SSFIktDaIC7Ydts6VRZC9DnfH5Tfa8vlTtSW63GmTOn7zgnoHYgw1SMM4aN+W+/e2pEurpWxEZ00nnVq+k6/c09DZZWr/DdihuWb18msLPZwu/JsO3b+0xrsDY2wp/d0pTxedH7C49OKV44WK7TjvfT5ItbuusyAOnFN5ZcJDZFFh/Llh5RRDpfzbAUZfQECL2URxjRlGGk7ZwrWEA8uT8nrEJKqdQ3Ztv9EkTdO/GQM5PEJPE6LEt+vIiXHXdquwujIznAv3jrLbjP8GJ/zMLlh6soR9ZLUiAznNuNSidOBqIj5F0tsWfwyh2/uexGXnuxH1toVEC5dQQtxpZfcnZt2Y+YnzGIE9XB3O7ct4grAXt6KO4qmbeOVTn/59oa5Yt1P8JXd7orpBGJ5qC7SS8h96ewymE/YwXsu39ayYUebV1yez5FXbG9ctbXZ7b3beMfF6xrWbGi6LdYl66nc2np7sRRjbAK2BY5TsXPlsvSp7xfKXLS3dpfk2abPUnop9g5EQMu5bSURLVIDx4CPFB9hdkXjPc+l9TrCwofFzwvdRbmPcpS8veicrzn7n0zouekglKV7H6phpV1XczR53+5YdJhjpxKvCbEaFPsGu5TuPNDUt3+00zvOo1sd89CcGtKtHEBC7eNxR0hvvH3VKrozevXqEY6ORcNO0PF17N1LX70v0xGhJRNJHWgjafH0PjA9JJcIwmLnnyWu4TSvq8bbqwKnDHcx78VwTUcnHaR5EuoZ3B7ngvuXL59/GuPA5Vdy79Klcx/vARPCu15WPkEP2//2k5K6qKcg02jhwuRl9lyeQ64q9Abz8NmwS23AZAqDSd01tUWGKYVCVClrBb63L+nLhJIwzsQlkdpHH7FGMZMRY6IVi3oKSWnVtoteJwOXO8r3FVMEaHQS80wEeHyjiQpEQQwVhcz1a5bndC+X6wxKlU4vXw52iR1dPfDqUDwiEIZQBBMGRSGuCQvAA0NwadTQdPWjvwJHGJWIsA3yPiNUiNJ6uIA/zFDGF3sSSbFJjat1SnEOD70YmWgaCSuNcoEzmIeGGmPATYoQhVyGiAty+eij6CTDSGu1SQEvX0k++GeYK+q2FEVdjv3iwtuSfDQDI4fqGm2uYHXY3uGmkr9X+LQiHVKsLpi6Nzc/m/cpMA/TFBvU9DSKfJvcSuui01WEEbdFq4PbAlUXdUVSFEf6kDalYkSr6lN5A/4wLJIvDKB9mNBfXw8WbCyNc5EsRCKRazHVGpUWl0sQKZOMc130BtnD0FChIKDuQwR+CKOtSj8Sdgqbl0ajFPxaQg7VNEEuxkYRrUqJatEJg8B7m7YSW4Noscmwjdg2KWFC8CPio01gK+JIVmmGjhZNS1JYtbgjXBNoCoSrHTichyIplfLITKSjmMWSqLUqSlW1KZGqcIRCtHv3yp2k0llokU5rC5e6G8gKuQoRSRAtEgAO4saM/cTAl+cIEHybXBPb8nH52UEXJlFbfq38DbTm6dlcLf+7c0S6muGcfIQAGMeKpb3BG5TFy8dVu7K4PHaWQFKEbLftYNwaP+5Txk7DDuan48efrPcHfBxyQPY9B9wzewgWzBcE0BWYwI9hrNWGH12JCgLToFY5iiIrkCopl2FI4LYA74m3SSqNriYMGlukKrhNneOF+RLcZlTR6bSurW1/SJFHAwhGEXqptRw3NWI84rGQFldZlX8KOQZVaWTSbF/ysUMkBCPZTPrQnCyhjMX88rUxHiZONehMfhjgWIPGzaSnP5NT+BmH0bvbGO9OhGaDJeSMgAr9VLMW30Bs2EBueJd4F1cr+gjQ6WJD0Wx2JCVlBlsx26n4xTNec8lsi5cdlXXK10ya1GpWdoKC62NPD49V7YvdE3Pvxar3Uafjr42JNZ+IPTRIvu1oOQGOga8eDCjptYUuq9WXYastnPQWyB7GecDmPuJwHnHZD8DOraIZ00Xg+cOTBYhJJ5ebdGi3o1tXJpAEMSmftAsbKMWzsaljv0dMnPDhj0faWLAwiECQwxNb4FppgaQmdwkGAcD/5+FZCD4bRvhcRd1CkYFHfTVOz8rL0UOOSGbPzDULyQntpyaNm2kfO8aYeeBbXU+g7nbT1qjKaQwFrIxvXSvuf/rFlO6Mb8Gd+O46NgPbymP2V3HLXhy7z+/bg8Y6KJY8HhS47TjZtQPuaAWHmsrb8HbrUHmDOPiFcel7zgZcc9lw7uvYnf5b8NbdflCQwvya/TXXrvUz/JmvXkz4OecLDmAzfgwqfFpmObMTdhR2CJZ7AfGHTMInMBmYAyGg2egka/hD43FigsIlxvPj9sMpcBm8Ask6M31BW6ytWpf3zmsU6nEd9/spWHGvv/Dq/7AQltEYrDsONMy8E0FrGkO3ZFuPCzgvzBu6lWkyoJjRf6LT5vOPB/S1foVfsb/igug7mV0L5FXjJpVOVjgUORxEy+RlLVpQ15j9xmalibnajc8yLYsxlzZN6Nw8pXvzxI5NIK5BCgLT6nwiRuh8/KOqdn6nb/cjArfjt3T2jAF9JWUMn4MioF1TMD7VV19/CJ+r7ucaNE59XnyrPH0HATqyi7+/8fQdE8Xv+QHmK4B3X7nlCnP577z0y9/S1xjtNR8DAQUg+B9LKOJRnl0KNPeBzXAZqcEv+0SjAQgGgdrCgaBY1u1SgCBMNDGaGqgFEsTAFAUneAt2wVy0SKkK7H/fBfRC/W8pWh0HhNn//0fDDdgDO1kCsBMU/II2xP/GtXZqo5oKPqe5fyFmOF/evYK8r8xQ4FUYUiwAj/oLW4p277VUsRdaGnNd0NIaa4+WOa3WtgiMNrgjgVDjUjaFLQklO5Y2J4LNalULq2HUJLuuQolyKX1y5So0MSnVBNMgjFKjUZFaNWrl2qxUuWZVwho4lWrQiPI5k002XrNJcgHx5mTVg8nzRrA5andh5KO7rYUfkeF6TJ12DTnqc+UTMZHZyoHSRZhzYqMGw2J+Ho1NLNKMrMLlDUF8ZMpEkzorITPhK7UnyjtxswieXcu+Iv4IK8vPtySTcRi0gd0VADHhgzHQ9mwAAAA=) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:block;src:url(data:font/woff2;base64,d09GMgABAAAAAAVsABAAAAAACmQAAAUQAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAgRwRCAqILIZKCyYAATYCJANIBCAFhCYHIAwHG0IIUZQwzmKyrw94IMMbrwzhJVStSE3Uht35ViN0r3/abh0jIRLiSdDPSfDPc7+67/2YyACaM7wctK1r1uAjsFFE2wQTP7/ONzEkAHFLANvJ/zSFwrbYx8O381VdwlEC4W6Ag9GA8oEnMgAb6P/7uuz9UW33D+zuCeSRAnmSZU9lT4nvqxN5DODTirf0PwA87PwvLHMbO2d6VCHoNYKqpPz//5ivu4sCmmYDDWc8iwrbaOfZqNoGNKOosn2QAoriD/6B5B9tE1F70UMqhLK0F4VAFgBYQJIkLUvy8kQgrSvEcg5mO3ALATsBCKQtdFgJy2MLNxUIAl2baYz3bSkX6KWFSAncQDWEDkBRzDTPD/OF9YMI3r4A4KAfrgcaaQ/ASClUZez+AcCKoXtZb7fQHqTSEMv3twse/gRDDgBkUG0x05yX5UwL8LvMSksBqbILiFMxBS9CzR/gG8A/ECgAVVYbQjxXQN9fwCZvqGthZecMR+NJFCrdPQRpA/feO2u0kvITmBCSQkEUKqCW2afjDzQBbaAJqDIGuI06iJXv1wD1ci6VLPQy7XS6UG/mqztlL787O7onW7u7i3Xb25DWbpDMGnhoHes2ER7a2sJcrJjB0zGHVE7HjLl0GnScJFnsjKbdIMmHIZE+kBzMlmLB9CPzySe2IixmCZgdpN3FGGlXSGbJioTYBUwi0ndoS6jbRYhk3sLQ8hmIKEoWwMOLttjxy9B1unOOEWaTSJ+FQZ9RO2dwht5hDJhbB8K1ch3s61sFCLyX7qKDmB3kTQpApttE6rQAWgZCvCONetTGMikWjE+bT85airBYQgonZizGpsyKa5n3SPsB697B0NtAIrWKDlcnxiaFq6ro1LQKOkKVNECXU1Q7FUd1UFQFNZAQoamgIf1geiEnkCdkS12kLfP/MJdjxy1gC9zKIefgr7qwqLLkpOjy2rCMDqtbHfQ3iv5Kd8D3ig9tl20fKuA7sb020ny5bB0YRyw3XA5vrxHwgxBoJNkFtaLSW4Fe0f7eRbk9V3K6ZarytjJhe7faLDJGkuas4CfyfZNueBy6eWaDH5FayQ9XJzAJ4epKfmpKhfsoS4s8I3vCfKJre/VTe4pNkx0i5KGh/RHmFwiyWz4m3W12fPqgBYZC83398/kvHjb7ezm4ONxphhyPnmoXu+TcrJQCda2sul8ewg8MSKPFkP3kAOm1e/sP2G2LSpvV4/F+ygIqPDk9L+mtPXt4psw8SEQztCgoUEwxlBiUHh3VjnmS8vxcSXm9xmvEkV8dFJzBF4PbB9vHxGjx9d7l8PDjWsH10Sjtve1t5UTfcbrfs089Ab5aj+fOzs892lcDywMIAGIwNplHwgqAQwAHsE3SWxAADuVs7uuPqAyj/ycD9icAvjbuzBj7H6z9Gb1ztIz9BQQ8YAEAAviK3BYTyNtSC0BQJMssMUhrQjrkQABYQjikKmeDLSEHlECX+k0AfBIo+5H0QAxxWMAg44aAagr44H9mS9efbUkf7MDSkx2aw9iRtgErNpUQE2TV2TFJH+wCWemXWcQLjiAynGLMhJPwSEc0HotjmqCZOnQ4nsIwhyiQsg5EQjmg6Qw88r1iGioa6uqCrphPjJWzopaJTtsgoCGtX31pF6J60J+ivZitVkdidjugG7hgZEX3kYBGikbaLj3iIDqTLadylkllaKqqYvHE97sgVJAQWRWg2eoTE3k2hXq7NACS+qLdC+8BAAA=) format('woff2');}
+
+    svg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .bold { font-weight: 700; }
+    .reg { font-weight: 400; }
+    @keyframes pr0{0%,1.5%{opacity:1;transform:scale(1)}4.5%,6%{opacity:0;transform:scale(0.15)}8.5%{opacity:1;transform:scale(1.08)}9.9%,100%{opacity:1;transform:scale(1)}}
+.pr0{transform-box:fill-box;transform-origin:center;animation:pr0 10.6s ease-in-out infinite;}
+@keyframes pr1{0%,1.5%{opacity:1;transform:scale(1)}4.5%,9.4%{opacity:0;transform:scale(0.15)}11.9%{opacity:1;transform:scale(1.08)}13.3%,100%{opacity:1;transform:scale(1)}}
+.pr1{transform-box:fill-box;transform-origin:center;animation:pr1 10.6s ease-in-out infinite;}
+@keyframes pr2{0%,1.5%{opacity:1;transform:scale(1)}4.5%,12.7%{opacity:0;transform:scale(0.15)}15.3%{opacity:1;transform:scale(1.08)}16.6%,100%{opacity:1;transform:scale(1)}}
+.pr2{transform-box:fill-box;transform-origin:center;animation:pr2 10.6s ease-in-out infinite;}
+@keyframes pr3{0%,1.5%{opacity:1;transform:scale(1)}4.5%,16.1%{opacity:0;transform:scale(0.15)}18.6%{opacity:1;transform:scale(1.08)}20%,100%{opacity:1;transform:scale(1)}}
+.pr3{transform-box:fill-box;transform-origin:center;animation:pr3 10.6s ease-in-out infinite;}
+@keyframes pf0{0%,1.5%{opacity:1;transform:none}4.5%,8%{opacity:0;transform:translateY(8px)}12.2%,100%{opacity:1;transform:none}}
+.pf0{animation:pf0 10.6s cubic-bezier(.22,.9,.32,1) infinite;}
+@keyframes pf1{0%,1.5%{opacity:1;transform:none}4.5%,11.9%{opacity:0;transform:translateY(8px)}16.1%,100%{opacity:1;transform:none}}
+.pf1{animation:pf1 10.6s cubic-bezier(.22,.9,.32,1) infinite;}
+@keyframes pf2{0%,1.5%{opacity:1;transform:none}4.5%,15.9%{opacity:0;transform:translateY(8px)}20.1%,100%{opacity:1;transform:none}}
+.pf2{animation:pf2 10.6s cubic-bezier(.22,.9,.32,1) infinite;}
+@keyframes pf3{0%,1.5%{opacity:1;transform:none}4.5%,19.8%{opacity:0;transform:translateY(8px)}24%,100%{opacity:1;transform:none}}
+.pf3{animation:pf3 10.6s cubic-bezier(.22,.9,.32,1) infinite;}
+
+    
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+  </style>
+  <rect x="0.5" y="0.5" width="629" height="223" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
+  
+    <!-- Top accent bar -->
+    <rect x="30" y="28" width="24" height="24" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1" class="pr3"/>
+    <svg x="34.5" y="32.5" width="15" height="15" viewBox="0 0 24 24" color="#9A0B10"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M5 16h14"/><path d="M9 3.5v12.5"/></g></svg>
+    <g class="pf0">
+      <text x="66" y="45" font-size="17" fill="#1E0B0C" class="bold">NYC Taxi Trip Pipeline</text>
+      <text x="30" y="76" font-size="12" fill="#7A5E5A" class="reg">nyc-taxi-realtime-pipeline</text>
+    </g>
+    <rect x="576" y="26" width="9" height="9" rx="2" fill="#F08A80" class="pr0"/><rect x="588" y="26" width="9" height="9" rx="2" fill="#E1141A" class="pr1"/><rect x="588" y="38" width="9" height="9" rx="2" fill="#9A0B10" class="pr2"/>
+
+    <line x1="30" y1="88" x2="600" y2="88" stroke="#EAD3CC" stroke-width="1"/>
+    <g class="pf1"><text x="30" y="116" font-size="13.5" fill="#7A5E5A" class="reg">Batch &amp; real-time streaming pipeline with PySpark, Databricks, Delta</text><text x="30" y="140" font-size="13.5" fill="#7A5E5A" class="reg">Lake &amp; Kafka.</text></g>
+
+    <line x1="30" y1="162" x2="600" y2="162" stroke="#EAD3CC" stroke-width="1" stroke-dasharray="3 4"/>
+
+    <!-- Bottom language dot + tags -->
+    <g class="pf2">
+      <rect x="30" y="184" width="11" height="11" rx="2.5" fill="#9A0B10"/>
+      <text x="49" y="194" font-size="12.5" fill="#1E0B0C" class="reg">Python</text>
+    </g>
+    <g class="pf3">
+      
+      <rect x="491" y="178" width="61" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+      <text x="521.5" y="194" font-size="11.5" fill="#1E0B0C" text-anchor="middle" class="reg">Python</text>
+    
+      <rect x="560" y="178" width="40" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+      <text x="580" y="194" font-size="11.5" fill="#1E0B0C" text-anchor="middle" class="reg">SQL</text>
+    
+    </g>
+  
+</svg>

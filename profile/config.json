@@ -1,0 +1,144 @@
+{
+  "username": "mdfaizan-21",
+  "name": "Mohd Faizan",
+  "displayName": "MOHD FAIZAN",
+  "role": "Full Stack Developer and Data Engineer",
+  "location": "",
+  "photo": "avatar.png",
+  "palette": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  },
+  "about": [
+    {
+      "message": "Building data engineering projects with PySpark, Databricks & Apache Kafka",
+      "date": "2026-12-25",
+      "ref": "HEAD -> main"
+    },
+    {
+      "message": "Exploring distributed systems, data pipelines & real-time processing",
+      "date": "2026-08-05"
+    },
+    {
+      "message": "Open to collaborating on Data Engineering & Open Source projects",
+      "date": "2026-08-01"
+    },
+    {
+      "message": "Ask me about Python, SQL, PySpark, Spark & Data Engineering",
+      "date": "2026-03-06"
+    },
+    {
+      "message": "Reach me at 2k23.cs2314006@gmail.com",
+      "date": "2026-02-18"
+    }
+  ],
+  "stack": [
+    { "name": "SQL", "icon": "sql" },
+    { "name": "PySpark", "icon": "python" },
+    { "name": "Apache Spark", "icon": "apachespark" },
+    { "name": "Databricks", "icon": "databricks" },
+    { "name": "Delta Lake", "icon": "deltalake" },
+    { "name": "Apache Kafka", "icon": "apachekafka" },
+    { "name": "Python", "icon": "python" },
+    { "name": "AWS", "icon": "aws" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Kubernetes", "icon": "kubernetes" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Java", "icon": "java" },
+    { "name": "Spring", "icon": "spring" },
+    { "name": "Hibernate", "icon": "hibernate" },
+    { "name": "RabbitMQ", "icon": "rabbitmq" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "C", "icon": "c" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projectsTitle": "Featured Projects",
+  "projectsSubtitle": "Data engineering pipelines, collaborative tools & backend platforms",
+  "projects": [
+    {
+      "name": "NYC Taxi Trip Pipeline",
+      "repo": "nyc-taxi-realtime-pipeline",
+      "url": "https://github.com/mdfaizan-21/nyc-taxi-realtime-pipeline",
+      "description": "Batch & real-time streaming pipeline with PySpark, Databricks, Delta Lake & Kafka.",
+      "language": "Python",
+      "tags": ["Python", "SQL"]
+    },
+    {
+      "name": "MegaMart Data Pipeline",
+      "repo": "SuperMarket-Data-Pipeline",
+      "url": "https://github.com/mdfaizan-21/SuperMarket-Data-Pipeline",
+      "description": "Centralized data platform consolidating sales, inventory & supplier data across 5 stores.",
+      "language": "Python",
+      "tags": ["Python", "SQL"]
+    },
+    {
+      "name": "Vibe Code Editor",
+      "repo": "Web-Based-Collaborative-Code-Editor",
+      "url": "https://github.com/mdfaizan-21/Web-Based-Collaborative-Code-Editor",
+      "description": "Collaborative web-based code editor built with Next.js, TypeScript & JavaScript.",
+      "language": "TypeScript",
+      "tags": ["JavaScript", "TypeScript"]
+    },
+    {
+      "name": "Linklitics URL Shortener",
+      "repo": "UrlShortner",
+      "url": "https://github.com/mdfaizan-21/UrlShortner",
+      "description": "Spring Boot URL shortener with JWT auth, fast redirects & click analytics.",
+      "language": "Java",
+      "tags": ["Java", "JavaScript", "SQL"]
+    }
+  ],
+  "links": [
+    {
+      "name": "LinkedIn",
+      "handle": "mohd-faizan",
+      "url": "https://linkedin.com/in/mohd-faizan-ab7a892b3",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Gmail",
+      "handle": "2k23.cs2314006",
+      "url": "mailto:2k23.cs2314006@gmail.com",
+      "icon": "gmail"
+    },
+    {
+      "name": "HackerRank",
+      "handle": "cs1e2314006",
+      "url": "https://www.hackerrank.com/cs1e2314006",
+      "icon": "hackerrank"
+    },
+    {
+      "name": "LeetCode",
+      "handle": "mdfaizan-21",
+      "url": "https://www.leetcode.com/mdfaizan-21",
+      "icon": "leetcode"
+    }
+  ],
+  "footer": {
+    "command": "git push origin main",
+    "status": "Everything up-to-date"
+  }
+}

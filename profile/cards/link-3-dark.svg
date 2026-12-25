@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="108" viewBox="0 0 300 108" role="img" aria-label="HackerRank — cs1e2314006">
+  <title>HackerRank — cs1e2314006</title>
+  <defs>
+    
+  </defs>
+  <style>
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:block;src:url(data:font/woff2;base64,d09GMgABAAAAAAS4ABAAAAAACOgAAAReAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVF4AXBEICoZEhVELGAABNgIkAxgEIAWEPgcgDAcbRQdRVFGmkn2VYNPdt8BKSFkhZFqnhGx9bnWMkgThePw5KzcE//+tlff96ukzW7W7YSIFbCPMjF0gF8LjEYQJNwRYRRMbNLdbEwNC+opohCaibSLG8+Tt/W0+7zzAzruEBxR2N/BEIokSacjOmuSkCvLuxouZ2BO5PPjJSlb55ZcA6u9/AHXYmXDAMXE5bUwMfGzwLso4+tEaNMagPamM47Vp4NYNmgaYBZbn0iK77DMu+jwIVAIAI+KIgNdddzoWHp+gRYD//wMAWAw0kD3bOrdnAURAl05R2awmCrCbeADL0GgNJpkNDBUCfpm4dAe4R28H659/CZyvp+G90fM2B1vtBdBbgUiRgfYc6M/mXiujgP2X7FGtkIE6ijliaQ2AgAOWSE1gL2D5pRpAHwAG3MQKIVJksaJ6wf6x3sabaCddelggzzX6FS7x1HHHNCWBUdR5/1YAAoCOoArqoAkAiDpq7EkUyn0UPRc/om11ZejWu7Jj5faaLJPKeR5q0w3+dOZrEiiloTbvF5IEcKdQWUt82MuyTeVusio44knPcOh+kIIq35n4bg8oyLBKH3/4hvc1tyhdn/BKU0qJHw3npFZyJBtrc0U4DeBsl26quaPy3VB7m9KtoFBYr00hCoRsepovpvX/QEBxr18vMJkibFYuMN1rU6WqWB9Rht0/qVKl9oZdcAnWraicNxK+Ik/5qRHgxYUKoHQcLEDRYSoItyIqgE+LQuMJvhu3cSKRVImYbYxSLhVx4lbMd48nQC8YJsggu5UjA2ECcoEAF3FRxmMraPJfHOcrJiydqB1ySoaGSlifA2oS2VrK9NgP+3ooSVvrp+faYCkxaVS6gCXYYQ5p92Lv/+4O4n1Hy+Kj2iJPiUWvMYRdUdBLHiWpMOQQFZIMckVEogshDlJhAzLIYAfN0RokljOkP2p5dbWgNvpj8wC2PaWfbIofnptfc9AG/P4X3zYQwT4aKSWcRs1iHhSF44QchUeIAGTgrM546YbRBpqgKEkFWEwrFDQjV0tIRi5n9PjyuS7bcvzwdlF8cjRMsoJAjAQ79+s2Np2Odt3r+nURHwZ9VGmJOKMSNmReXe2IP9OP7YX13TK3cDChUokzSYnKzBkdLmCrOK/sD68KaFt04ML3taFW078WnfsI8PLJ+cNo/RePPv2c8r+Xv9l9AGIGQPjlQB0AEP71qvFbwLLx7xW+19/V39ba1RIQCJopukQ8ZDPHQFCDo1YB3OIHo0h3ryim2gOKM10LJTLcHkpBV8vJsaH6cggqdaREVHtAaUUl/0u1xoO1Qj5ZYCcj89hUHzqbyZLZ02XmEjJbIHUSCoT61tKZch5Z4k2XSNlCAWKskcYaY8xwDdF5kPIB7TXNUnOzxStz9S9YvBCK1JIjwltVjI6Nva0vIfRGtmxcLUFhh04dapwjR2FLKOmkGDylMRPlcqdGGWUvG4zNKQZ2Xnuz4QKtDo/rbnMCwf7vNgESfU3/Vy6qBwA=) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:block;src:url(data:font/woff2;base64,d09GMgABAAAAAAQUABAAAAAACAAAAAO6AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAdBEICoRshAcLFgABNgIkAxYEIAWEJgcgDAcbbQbILgbsluMQLz3Nll6GMTaGUWkoj/vy8fD9Wvnnvp6Z3e0OIGkikiTJ7tqEhQGVSnmg8QFAyfj//LCf7c0MvE1NTuzP//xEJUHKR75QEE94o/8B/GG7jd3hWF9QjwX98r+w7OpS/VLH3+vii7/xU23Re/3ELwFJt4gEI9Ao3CkiFSQcDFhEI44ZphcGKvjbgwg0AyRJKAt16oVArhsmzNRwsghkJagBgdwAYtiXV59tQ5YG8AhINpXSSmxVmbR7bgOYE2yP9aAPL0CiQWUOf9TZkwEc1ctC9u//D2T/YlgvwBx58YA0IH1DLwQh1EtoB4t+sLta7SUMNm9HepiWQjt4mZCiFUAgQVRSlbQSIH0ACRnawQm0g7cRaOcJnJJeovIQNQ1dAws13Hxm7bV7b40KYaG60RA1WoIctAMKXMBvQAkQkiQkIQTNWjZ0L9hdqIwOHWiEIhVZUcqzPK0b9ty7p/HuzHHq6tjGO++5E02383zZxadoelAU0XQ93321E/UzskkwKY98KNnG5ZefI/LdVWi8tgnavu17T2gZ9XAp36Tx1sKNnrQPd5PmHs1uxStd0zUKXLJshSF237VynLqcKu0oRjZJyrP3LN0wEyV54PO+bYseRNv91fsefJB8/G9Wx+SY80ej/U93uNrhjfPvOqZ7g/GNqQP/G5Yh48lct1I710idKlkhvUGetz4521iql5fX517YXeMR3rTJb1IETsXfhZIkqBvCbaNtzn8RsM3Gdrz7Zge7Zls+0OpfGS4Nr/XagXwbu2azA0oSvGWyzvkufJ2N63CoubmuWkFi37DInd1NxvSN4vMg2zZlNm/bXv7EWPh4+6py/HnvUY53vT3+teI3zBuwgfKZwXQilJvrTqLbU3qTRh0xjsHMgBWUkxmvnyw93ugj0kOOCdXqYqYxAAik4aUffd7+2vB47Hdylr2CJ7ePGfDk8c0vv504aRL3RqhIIPghrbTyRfjTecCAvlOklTAhJckqLCwrZQYI5A6pd0KF4bxMQmG3TJQaUPVyhdDNAyT1qpAZ7gRKBpiDsi7CekU/fEPQTAeoqFeFlprJf6NWqFhsqA8xELME0YOqqWhAtbQtiWtY4rcAgRpYlDI0MKTiN9RTV9awYBFqaIBLT01PR8dYcUOeG5EunUOcn0NhgCcX3x8wNLJuwRXXsEzbIq7iiWhMY+AlWQuGOhpqlnD5LFvSNrRAlElFoiUjhOw0dd2Cvr7Jsiq1mqE+jYJZNS42MjiVtVr0QOg9E7WH3wcA) format('woff2');}
+
+    svg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .bold { font-weight: 700; }
+    .reg { font-weight: 400; }
+    @keyframes lb0{0%,1.5%{opacity:1;transform:scale(1)}4.5%,6%{opacity:0;transform:scale(0.15)}8.9%{opacity:1;transform:scale(1.08)}10.5%,100%{opacity:1;transform:scale(1)}}
+.lb0{transform-box:fill-box;transform-origin:center;animation:lb0 11.4s ease-in-out infinite;}
+@keyframes lb1{0%,1.5%{opacity:1;transform:scale(1)}4.5%,7%{opacity:0;transform:scale(0.15)}10%{opacity:1;transform:scale(1.08)}11.5%,100%{opacity:1;transform:scale(1)}}
+.lb1{transform-box:fill-box;transform-origin:center;animation:lb1 11.4s ease-in-out infinite;}
+@keyframes lb2{0%,1.5%{opacity:1;transform:scale(1)}4.5%,8.1%{opacity:0;transform:scale(0.15)}11%{opacity:1;transform:scale(1.08)}12.6%,100%{opacity:1;transform:scale(1)}}
+.lb2{transform-box:fill-box;transform-origin:center;animation:lb2 11.4s ease-in-out infinite;}
+@keyframes lb3{0%,1.5%{opacity:1;transform:scale(1)}4.5%,9.1%{opacity:0;transform:scale(0.15)}12.1%{opacity:1;transform:scale(1.08)}13.6%,100%{opacity:1;transform:scale(1)}}
+.lb3{transform-box:fill-box;transform-origin:center;animation:lb3 11.4s ease-in-out infinite;}
+@keyframes lb4{0%,1.5%{opacity:1;transform:scale(1)}4.5%,10.2%{opacity:0;transform:scale(0.15)}13.1%{opacity:1;transform:scale(1.08)}14.7%,100%{opacity:1;transform:scale(1)}}
+.lb4{transform-box:fill-box;transform-origin:center;animation:lb4 11.4s ease-in-out infinite;}
+@keyframes lb5{0%,1.5%{opacity:1;transform:scale(1)}4.5%,11.2%{opacity:0;transform:scale(0.15)}14.1%{opacity:1;transform:scale(1.08)}15.7%,100%{opacity:1;transform:scale(1)}}
+.lb5{transform-box:fill-box;transform-origin:center;animation:lb5 11.4s ease-in-out infinite;}
+@keyframes lb6{0%,1.5%{opacity:1;transform:scale(1)}4.5%,12.3%{opacity:0;transform:scale(0.15)}15.2%{opacity:1;transform:scale(1.08)}16.8%,100%{opacity:1;transform:scale(1)}}
+.lb6{transform-box:fill-box;transform-origin:center;animation:lb6 11.4s ease-in-out infinite;}
+@keyframes lb7{0%,1.5%{opacity:1;transform:scale(1)}4.5%,13.3%{opacity:0;transform:scale(0.15)}16.2%{opacity:1;transform:scale(1.08)}17.8%,100%{opacity:1;transform:scale(1)}}
+.lb7{transform-box:fill-box;transform-origin:center;animation:lb7 11.4s ease-in-out infinite;}
+@keyframes lb8{0%,1.5%{opacity:1;transform:scale(1)}4.5%,14.4%{opacity:0;transform:scale(0.15)}17.3%{opacity:1;transform:scale(1.08)}18.9%,100%{opacity:1;transform:scale(1)}}
+.lb8{transform-box:fill-box;transform-origin:center;animation:lb8 11.4s ease-in-out infinite;}
+@keyframes lb9{0%,1.5%{opacity:1;transform:scale(1)}4.5%,15.4%{opacity:0;transform:scale(0.15)}18.3%{opacity:1;transform:scale(1.08)}19.9%,100%{opacity:1;transform:scale(1)}}
+.lb9{transform-box:fill-box;transform-origin:center;animation:lb9 11.4s ease-in-out infinite;}
+@keyframes lb10{0%,1.5%{opacity:1;transform:scale(1)}4.5%,16.5%{opacity:0;transform:scale(0.15)}19.4%{opacity:1;transform:scale(1.08)}21%,100%{opacity:1;transform:scale(1)}}
+.lb10{transform-box:fill-box;transform-origin:center;animation:lb10 11.4s ease-in-out infinite;}
+@keyframes lb11{0%,1.5%{opacity:1;transform:scale(1)}4.5%,17.5%{opacity:0;transform:scale(0.15)}20.4%{opacity:1;transform:scale(1.08)}22%,100%{opacity:1;transform:scale(1)}}
+.lb11{transform-box:fill-box;transform-origin:center;animation:lb11 11.4s ease-in-out infinite;}
+@keyframes lf0{0%,1.5%{opacity:1;transform:none}4.5%,8%{opacity:0;transform:translateY(5px)}12.2%,100%{opacity:1;transform:none}}
+.lf0{animation:lf0 11.4s cubic-bezier(.22,.9,.32,1) infinite;}
+@keyframes lf1{0%,1.5%{opacity:1;transform:none}4.5%,17.8%{opacity:0;transform:translateY(5px)}22%,100%{opacity:1;transform:none}}
+.lf1{animation:lf1 11.4s cubic-bezier(.22,.9,.32,1) infinite;}
+
+    
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+  </style>
+  <rect x="0.5" y="0.5" width="299" height="107" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1"/>
+  
+    <rect x="20" y="14" width="7" height="7" rx="1.8" fill="#24100F" class="lb0"/><rect x="31" y="14" width="7" height="7" rx="1.8" fill="#9A1218" class="lb1"/><rect x="42" y="14" width="7" height="7" rx="1.8" fill="#E1141A" class="lb2"/><rect x="53" y="14" width="7" height="7" rx="1.8" fill="#FF5A5E" class="lb3"/><rect x="64" y="14" width="7" height="7" rx="1.8" fill="#5A0D12" class="lb4"/><rect x="75" y="14" width="7" height="7" rx="1.8" fill="#24100F" class="lb5"/><rect x="86" y="14" width="7" height="7" rx="1.8" fill="#E1141A" class="lb6"/><rect x="97" y="14" width="7" height="7" rx="1.8" fill="#FF5A5E" class="lb7"/><rect x="108" y="14" width="7" height="7" rx="1.8" fill="#5A0D12" class="lb8"/><rect x="119" y="14" width="7" height="7" rx="1.8" fill="#9A1218" class="lb9"/><rect x="130" y="14" width="7" height="7" rx="1.8" fill="#24100F" class="lb10"/><rect x="141" y="14" width="7" height="7" rx="1.8" fill="#FF5A5E" class="lb11"/>
+    <rect x="20" y="34" width="52" height="52" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1" class="lf0"/>
+    <g class="lf0"><svg x="33" y="47" width="26" height="26" viewBox="0 0 24 24" fill="#FF5A5E"><path d="M0 0v24h24V0zm9.95 8.002h1.805c.061 0 .111.05.111.111v7.767c0 .061-.05.111-.11.111H9.95c-.061 0-.111-.05-.111-.11v-2.87H7.894v2.87c0 .06-.05.11-.11.11H5.976a.11.11 0 01-.11-.11V8.112c0-.06.05-.11.11-.11h1.806c.061 0 .11.05.11.11v2.869H9.84v-2.87c0-.06.05-.11.11-.11zm2.999 0h5.778c.061 0 .111.05.111.11v7.767a.11.11 0 01-.11.112h-5.78a.11.11 0 01-.11-.11V8.111c0-.06.05-.11.11-.11z"/></svg></g>
+    <g class="lf1">
+      <text x="88" y="57" font-size="16" fill="#FBF3EC" class="bold">HackerRank</text>
+      <text x="88" y="77" font-size="12" fill="#A98F8B" class="reg">cs1e2314006</text>
+    </g>
+    <rect x="268" y="53" width="12" height="12" rx="2.5" fill="#5A0D12" class="lf1"/>
+    <path d="M271.5 62l5-5m0 0h-3.8m3.8 0v3.8" fill="none" stroke="#FF5A5E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lf1"/>
+  
+</svg>
