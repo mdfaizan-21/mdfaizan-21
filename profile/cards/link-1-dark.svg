@@ -49,16 +49,16 @@
   }
 }
   </style>
-  <rect x="0.5" y="0.5" width="299" height="107" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="299" height="107" rx="16" fill="#090E17" stroke="#1B2942" stroke-width="1"/>
   
-    <rect x="20" y="14" width="7" height="7" rx="1.8" fill="#24100F" class="lb0"/><rect x="31" y="14" width="7" height="7" rx="1.8" fill="#9A1218" class="lb1"/><rect x="42" y="14" width="7" height="7" rx="1.8" fill="#E1141A" class="lb2"/><rect x="53" y="14" width="7" height="7" rx="1.8" fill="#FF5A5E" class="lb3"/><rect x="64" y="14" width="7" height="7" rx="1.8" fill="#5A0D12" class="lb4"/><rect x="75" y="14" width="7" height="7" rx="1.8" fill="#24100F" class="lb5"/><rect x="86" y="14" width="7" height="7" rx="1.8" fill="#E1141A" class="lb6"/><rect x="97" y="14" width="7" height="7" rx="1.8" fill="#FF5A5E" class="lb7"/><rect x="108" y="14" width="7" height="7" rx="1.8" fill="#5A0D12" class="lb8"/><rect x="119" y="14" width="7" height="7" rx="1.8" fill="#9A1218" class="lb9"/><rect x="130" y="14" width="7" height="7" rx="1.8" fill="#24100F" class="lb10"/><rect x="141" y="14" width="7" height="7" rx="1.8" fill="#FF5A5E" class="lb11"/>
-    <rect x="20" y="34" width="52" height="52" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1" class="lf0"/>
-    <g class="lf0"><svg x="33" y="47" width="26" height="26" viewBox="0 0 24 24" color="#FF5A5E"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3.5"/><path d="M8 10.5v6"/><path d="M8 7.5h.01"/><path d="M12 16.5v-6"/><path d="M12 13a2.5 2.5 0 0 1 5 0v3.5"/></g></svg></g>
+    <rect x="20" y="14" width="7" height="7" rx="1.8" fill="#131E30" class="lb0"/><rect x="31" y="14" width="7" height="7" rx="1.8" fill="#1F4A94" class="lb1"/><rect x="42" y="14" width="7" height="7" rx="1.8" fill="#2C67C5" class="lb2"/><rect x="53" y="14" width="7" height="7" rx="1.8" fill="#6CA4F8" class="lb3"/><rect x="64" y="14" width="7" height="7" rx="1.8" fill="#163263" class="lb4"/><rect x="75" y="14" width="7" height="7" rx="1.8" fill="#131E30" class="lb5"/><rect x="86" y="14" width="7" height="7" rx="1.8" fill="#2C67C5" class="lb6"/><rect x="97" y="14" width="7" height="7" rx="1.8" fill="#6CA4F8" class="lb7"/><rect x="108" y="14" width="7" height="7" rx="1.8" fill="#163263" class="lb8"/><rect x="119" y="14" width="7" height="7" rx="1.8" fill="#1F4A94" class="lb9"/><rect x="130" y="14" width="7" height="7" rx="1.8" fill="#131E30" class="lb10"/><rect x="141" y="14" width="7" height="7" rx="1.8" fill="#6CA4F8" class="lb11"/>
+    <rect x="20" y="34" width="52" height="52" rx="12" fill="#131E30" stroke="#1B2942" stroke-width="1" class="lf0"/>
+    <g class="lf0"><svg x="33" y="47" width="26" height="26" viewBox="0 0 24 24" color="#6CA4F8"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3.5"/><path d="M8 10.5v6"/><path d="M8 7.5h.01"/><path d="M12 16.5v-6"/><path d="M12 13a2.5 2.5 0 0 1 5 0v3.5"/></g></svg></g>
     <g class="lf1">
-      <text x="88" y="57" font-size="16" fill="#FBF3EC" class="bold">LinkedIn</text>
-      <text x="88" y="77" font-size="12" fill="#A98F8B" class="reg">mohd-faizan</text>
+      <text x="88" y="57" font-size="16" fill="#F3F6FB" class="bold">LinkedIn</text>
+      <text x="88" y="77" font-size="12" fill="#8CA1BF" class="reg">mohd-faizan</text>
     </g>
-    <rect x="268" y="53" width="12" height="12" rx="2.5" fill="#5A0D12" class="lf1"/>
-    <path d="M271.5 62l5-5m0 0h-3.8m3.8 0v3.8" fill="none" stroke="#FF5A5E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lf1"/>
+    <rect x="268" y="53" width="12" height="12" rx="2.5" fill="#163263" class="lf1"/>
+    <path d="M271.5 62l5-5m0 0h-3.8m3.8 0v3.8" fill="none" stroke="#6CA4F8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lf1"/>
   
 </svg>

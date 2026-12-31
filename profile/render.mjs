@@ -1417,7 +1417,7 @@ async function renderStreakCard(config, data, themeMode) {
           maxStreakAnim - 1,
           Math.floor((sIdx / streakLen) * maxStreakAnim)
         );
-        const strokeColor = themeMode === "light" ? "#1E0B0C" : "#FBF3EC";
+        const strokeColor = palette.text;
         streakOverlay.push(
           `<rect x="${x}" y="${y}" width="${cellSize}" height="${cellSize}" rx="2.5" fill="${palette.squares[4]}" stroke="${strokeColor}" stroke-width="1.15" class="sk${bucket}"/>`
         );
@@ -1489,7 +1489,7 @@ async function renderStreakCard(config, data, themeMode) {
     .join("");
   const streakNote = longest.count > 0 ? `Longest streak (${longest.count}d)` : "Longest streak";
   regText += streakNote;
-  const legendStroke = themeMode === "light" ? "#1E0B0C" : "#FBF3EC";
+  const legendStroke = palette.text;
 
   const body = `
     <rect x="42" y="29" width="12" height="12" rx="2.5" fill="${palette.squares[4]}"/>

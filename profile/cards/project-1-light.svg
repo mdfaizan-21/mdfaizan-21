@@ -37,34 +37,34 @@
   }
 }
   </style>
-  <rect x="0.5" y="0.5" width="629" height="223" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="629" height="223" rx="16" fill="#F3F6FB" stroke="#D0DCEF" stroke-width="1"/>
   
     <!-- Top accent bar -->
-    <rect x="30" y="28" width="24" height="24" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1" class="pr3"/>
-    <svg x="34.5" y="32.5" width="15" height="15" viewBox="0 0 24 24" color="#9A0B10"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M5 16h14"/><path d="M9 3.5v12.5"/></g></svg>
+    <rect x="30" y="28" width="24" height="24" rx="6" fill="#E4ECF7" stroke="#D0DCEF" stroke-width="1" class="pr3"/>
+    <svg x="34.5" y="32.5" width="15" height="15" viewBox="0 0 24 24" color="#183E80"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M5 16h14"/><path d="M9 3.5v12.5"/></g></svg>
     <g class="pf0">
-      <text x="66" y="45" font-size="17" fill="#1E0B0C" class="bold">NYC Taxi Trip Pipeline</text>
-      <text x="30" y="76" font-size="12" fill="#7A5E5A" class="reg">nyc-taxi-realtime-pipeline</text>
+      <text x="66" y="45" font-size="17" fill="#0D1B2E" class="bold">NYC Taxi Trip Pipeline</text>
+      <text x="30" y="76" font-size="12" fill="#4F6482" class="reg">nyc-taxi-realtime-pipeline</text>
     </g>
-    <rect x="576" y="26" width="9" height="9" rx="2" fill="#F08A80" class="pr0"/><rect x="588" y="26" width="9" height="9" rx="2" fill="#E1141A" class="pr1"/><rect x="588" y="38" width="9" height="9" rx="2" fill="#9A0B10" class="pr2"/>
+    <rect x="576" y="26" width="9" height="9" rx="2" fill="#6FA0E6" class="pr0"/><rect x="588" y="26" width="9" height="9" rx="2" fill="#2C67C5" class="pr1"/><rect x="588" y="38" width="9" height="9" rx="2" fill="#183E80" class="pr2"/>
 
-    <line x1="30" y1="88" x2="600" y2="88" stroke="#EAD3CC" stroke-width="1"/>
-    <g class="pf1"><text x="30" y="116" font-size="13.5" fill="#7A5E5A" class="reg">Batch &amp; real-time streaming pipeline with PySpark, Databricks, Delta</text><text x="30" y="140" font-size="13.5" fill="#7A5E5A" class="reg">Lake &amp; Kafka.</text></g>
+    <line x1="30" y1="88" x2="600" y2="88" stroke="#D0DCEF" stroke-width="1"/>
+    <g class="pf1"><text x="30" y="116" font-size="13.5" fill="#4F6482" class="reg">Batch &amp; real-time streaming pipeline with PySpark, Databricks, Delta</text><text x="30" y="140" font-size="13.5" fill="#4F6482" class="reg">Lake &amp; Kafka.</text></g>
 
-    <line x1="30" y1="162" x2="600" y2="162" stroke="#EAD3CC" stroke-width="1" stroke-dasharray="3 4"/>
+    <line x1="30" y1="162" x2="600" y2="162" stroke="#D0DCEF" stroke-width="1" stroke-dasharray="3 4"/>
 
     <!-- Bottom language dot + tags -->
     <g class="pf2">
-      <rect x="30" y="184" width="11" height="11" rx="2.5" fill="#9A0B10"/>
-      <text x="49" y="194" font-size="12.5" fill="#1E0B0C" class="reg">Python</text>
+      <rect x="30" y="184" width="11" height="11" rx="2.5" fill="#183E80"/>
+      <text x="49" y="194" font-size="12.5" fill="#0D1B2E" class="reg">Python</text>
     </g>
     <g class="pf3">
       
-      <rect x="491" y="178" width="61" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-      <text x="521.5" y="194" font-size="11.5" fill="#1E0B0C" text-anchor="middle" class="reg">Python</text>
+      <rect x="491" y="178" width="61" height="24" rx="5" fill="#E4ECF7" stroke="#D0DCEF" stroke-width="1"/>
+      <text x="521.5" y="194" font-size="11.5" fill="#0D1B2E" text-anchor="middle" class="reg">Python</text>
     
-      <rect x="560" y="178" width="40" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-      <text x="580" y="194" font-size="11.5" fill="#1E0B0C" text-anchor="middle" class="reg">SQL</text>
+      <rect x="560" y="178" width="40" height="24" rx="5" fill="#E4ECF7" stroke="#D0DCEF" stroke-width="1"/>
+      <text x="580" y="194" font-size="11.5" fill="#0D1B2E" text-anchor="middle" class="reg">SQL</text>
     
     </g>
   

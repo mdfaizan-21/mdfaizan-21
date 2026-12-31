@@ -7,18 +7,18 @@
   "photo": "avatar.png",
   "palette": {
     "light": {
-      "card": "#FBF3EC",
-      "border": "#EAD3CC",
-      "text": "#1E0B0C",
-      "secondary": "#7A5E5A",
-      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+      "card": "#F3F6FB",
+      "border": "#D0DCEF",
+      "text": "#0D1B2E",
+      "secondary": "#4F6482",
+      "squares": ["#E4ECF7", "#B8D0F2", "#6FA0E6", "#2C67C5", "#183E80"]
     },
     "dark": {
-      "card": "#140A0B",
-      "border": "#2E1A1C",
-      "text": "#FBF3EC",
-      "secondary": "#A98F8B",
-      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+      "card": "#090E17",
+      "border": "#1B2942",
+      "text": "#F3F6FB",
+      "secondary": "#8CA1BF",
+      "squares": ["#131E30", "#163263", "#1F4A94", "#2C67C5", "#6CA4F8"]
     }
   },
   "about": [
